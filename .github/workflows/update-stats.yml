@@ -217,6 +217,26 @@ jobs:
             bstats_breakdown[name] = v
             bstats += v
 
+          prev_market = prev_total("market_plugins")
+          try:
+            index = get_json("https://dshopen.org/index.json")
+            if not isinstance(index, dict) or not isinstance(index.get("plugins"), list):
+              raise ValueError("no plugins array")
+            market_plugins = len(index["plugins"])
+          except Exception as e:
+            market_plugins = prev_market
+            warn_fallback("market_plugins", fail_reason(e), market_plugins)
+
+          prev_reads = prev_total("index_reads")
+
+          def load_index_reads():
+            data = get_json("https://dshopen.org/stats.json")
+            if not isinstance(data, dict) or data.get("total") is None:
+              return None
+            return int(data["total"])
+
+          index_reads = fetch_download("index_reads", prev_reads, load_index_reads)
+
           stats = {
             "stars": stars,
             "openvsx_downloads": ovs,
@@ -226,6 +246,8 @@ jobs:
             "plugin_downloads_breakdown": breakdown,
             "bstats_servers": bstats,
             "bstats_breakdown": bstats_breakdown,
+            "market_plugins": market_plugins,
+            "index_reads": index_reads,
             "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
           }
           with open("stats.json", "w", encoding="utf-8") as f:
