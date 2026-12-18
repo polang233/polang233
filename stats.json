@@ -1,6 +1,6 @@
 {
-  "stars": 672,
-  "openvsx_downloads": 45186,
+  "stars": 680,
+  "openvsx_downloads": 45251,
   "plugin_downloads": 1985,
   "plugin_downloads_max_platform": "minebbs",
   "plugin_downloads_by_platform": {
@@ -39,14 +39,14 @@
       "VelocityToolbox": 17
     }
   },
-  "bstats_servers": 88,
+  "bstats_servers": 82,
   "bstats_breakdown": {
-    "GoodsTrade": 36,
-    "NoTime": 31,
-    "VelocityToolbox": 19,
+    "GoodsTrade": 35,
+    "NoTime": 28,
+    "VelocityToolbox": 17,
     "TracesDeath": 2
   },
-  "market_plugins": 1714,
-  "index_reads": 917069,
-  "updated_at": "2026-12-17T05:11:54Z"
+  "market_plugins": 1733,
+  "index_reads": 932743,
+  "updated_at": "2026-12-18T04:39:16Z"
 }
