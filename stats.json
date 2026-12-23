@@ -1,18 +1,18 @@
 {
-  "stars": 700,
-  "openvsx_downloads": 46592,
-  "plugin_downloads": 2015,
+  "stars": 704,
+  "openvsx_downloads": 46893,
+  "plugin_downloads": 2023,
   "plugin_downloads_max_platform": "minebbs",
   "plugin_downloads_by_platform": {
-    "minebbs": 1083,
+    "minebbs": 1084,
     "klpbbs": 158,
-    "github_releases": 224,
-    "modrinth": 324,
+    "github_releases": 226,
+    "modrinth": 329,
     "spigot": 226
   },
   "plugin_downloads_breakdown": {
     "minebbs": {
-      "GoodsTrade": 136,
+      "GoodsTrade": 137,
       "NoTime": 923,
       "VelocityToolbox": 10,
       "TracesDeath": 14
@@ -24,13 +24,13 @@
       "GoodsTrade": 105,
       "NoTime": 35,
       "HeadSound": 0,
-      "TracesDeath": 42,
-      "VelocityToolbox": 42
+      "TracesDeath": 43,
+      "VelocityToolbox": 43
     },
     "modrinth": {
       "NoTime": 62,
-      "GoodsTrade": 174,
-      "VelocityToolbox": 88
+      "GoodsTrade": 178,
+      "VelocityToolbox": 89
     },
     "spigot": {
       "GoodsTrade": 110,
@@ -39,14 +39,14 @@
       "VelocityToolbox": 18
     }
   },
-  "bstats_servers": 84,
+  "bstats_servers": 85,
   "bstats_breakdown": {
-    "GoodsTrade": 35,
-    "NoTime": 28,
-    "VelocityToolbox": 19,
+    "GoodsTrade": 34,
+    "NoTime": 32,
+    "VelocityToolbox": 17,
     "TracesDeath": 2
   },
-  "market_plugins": 1755,
-  "index_reads": 991888,
-  "updated_at": "2026-12-22T06:00:20Z"
+  "market_plugins": 1775,
+  "index_reads": 1002722,
+  "updated_at": "2026-12-23T05:24:32Z"
 }
